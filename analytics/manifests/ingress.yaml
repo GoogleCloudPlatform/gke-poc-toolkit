@@ -6,9 +6,9 @@ metadata:
   annotations:
     kubernetes.io/ingress.global-static-ip-name: analytics3
     networking.gke.io/managed-certificates: managed-cert
-    kubernetes.io/ingress.class: "gce"
     # kubernetes.io/ingress.allow-http: "false"
 spec:
+  ingressClassName: gce
   defaultBackend:
     service:
       name: analytics-server
